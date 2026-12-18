@@ -199,7 +199,7 @@ When you switch, Spaces points Windows' Desktop folder at the space's folder. No
 
 #### Desklet
 
-With [Desklet](https://github.com/akiciemir/desklet) installed, `spaces[].desklet` names the layout Desklet shows on that space. Spaces writes the name to `%APPDATA%\Desklet\active_layout`; Desklet keeps one widget layout per name. If Desklet is not installed, this is skipped. Named layouts need a Desklet version that supports them.
+With [Desklet](https://github.com/akiciemir/desklet) installed, `spaces[].desklet` names the layout Desklet shows on that space. Spaces writes the name to `%APPDATA%\Desklet\active_layout`; Desklet keeps one widget layout per name. If Desklet is not installed, this is skipped. Named layouts need Desklet 0.3.0 or newer.
 
 #### Tile
 
@@ -224,7 +224,7 @@ With [Desklet](https://github.com/akiciemir/desklet) installed, `spaces[].deskle
 - [x] `Win+1…9` spaces on virtual desktops, move windows
 - [x] Per-space wallpaper, Desktop folder, apps
 - [x] Switch indicator, tray, live config
-- [ ] Per-space Desklet layouts (needs Desklet named layouts)
+- [x] Per-space Desklet layouts
 
 See the [open issues](https://github.com/akiciemir/spaces/issues) for a full list of proposed features (and known issues).
 

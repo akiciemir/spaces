@@ -199,7 +199,7 @@ Geçişte Spaces, Windows'un Masaüstü klasörünü alanın klasörüne çeviri
 
 #### Desklet
 
-[Desklet](https://github.com/akiciemir/desklet) kuruluysa `spaces[].desklet`, Desklet'in o alanda göstereceği düzenin adıdır. Spaces adı `%APPDATA%\Desklet\active_layout` dosyasına yazar; Desklet her ad için bir widget düzeni tutar. Desklet kurulu değilse bu adım atlanır. Adlandırılmış düzenler, bunu destekleyen bir Desklet sürümü ister.
+[Desklet](https://github.com/akiciemir/desklet) kuruluysa `spaces[].desklet`, Desklet'in o alanda göstereceği düzenin adıdır. Spaces adı `%APPDATA%\Desklet\active_layout` dosyasına yazar; Desklet her ad için bir widget düzeni tutar. Desklet kurulu değilse bu adım atlanır. Adlandırılmış düzenler Desklet 0.3.0 ya da daha yenisini ister.
 
 #### Tile
 
@@ -224,7 +224,7 @@ Geçişte Spaces, Windows'un Masaüstü klasörünü alanın klasörüne çeviri
 - [x] Sanal masaüstleri üzerinde `Win+1…9` alanları, pencere taşıma
 - [x] Alan başına duvar kâğıdı, Masaüstü klasörü, uygulamalar
 - [x] Geçiş göstergesi, tepsi, canlı config
-- [ ] Alan başına Desklet düzenleri (Desklet'te adlandırılmış düzen gerekiyor)
+- [x] Alan başına Desklet düzenleri
 
 Önerilen özelliklerin (ve bilinen sorunların) tam listesi için [açık konulara](https://github.com/akiciemir/spaces/issues) bak.
 
