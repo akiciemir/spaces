@@ -1,0 +1,40 @@
+[package]
+name = "spaces"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+description = "Hyprland-style workspaces for Windows: Win+1..9 switches virtual desktops with their own wallpaper, desktop folder, Desklet layout and apps."
+license = "GPL-3.0-only"
+repository = "https://github.com/akiciemir/spaces"
+
+[dependencies]
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = "1.0.154"
+tray-icon = "0.27.0"
+winvd = "0.0.49"
+# winvd takes HWND from windows 0.58; IDesktopWallpaper comes from the same crate.
+windows = { version = "0.58", features = ["Win32_Foundation", "Win32_System_Com", "Win32_UI_Shell"] }
+windows-sys = { version = "0.61", features = [
+    "Win32_Foundation",
+    "Win32_Globalization",
+    "Win32_Graphics_Dwm",
+    "Win32_Graphics_Gdi",
+    "Win32_Security",
+    "Win32_System_Com",
+    "Win32_System_LibraryLoader",
+    "Win32_System_SystemInformation",
+    "Win32_System_Threading",
+    "Win32_UI_HiDpi",
+    "Win32_UI_Input_KeyboardAndMouse",
+    "Win32_UI_Shell",
+    "Win32_UI_Shell_Common",
+    "Win32_UI_WindowsAndMessaging",
+] }
+
+[build-dependencies]
+embed-resource = "3.0.12"
+
+[profile.release]
+lto = true
+codegen-units = 1
+strip = true
